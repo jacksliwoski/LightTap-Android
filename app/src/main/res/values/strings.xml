@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Light Tap</string>
+    <string name="game_screen">Game</string>
+    <string name="settings_screen">Settings</string>
+    <string name="theme_label">Theme</string>
+    <string name="pace_label">Pace</string>
+    <string name="haptic_label">Haptic Feedback</string>
+    <string name="haptic_intensity_label">Haptic Intensity</string>
+    <string name="sound_label">Sound</string>
+    <string name="parallax_label">Parallax Effect</string>
+    <string name="theme_sunset">Sunset Glow</string>
+    <string name="theme_ocean">Ocean Lights</string>
+    <string name="theme_forest">Forest Twilight</string>
+    <string name="pace_slow">Slow (2s)</string>
+    <string name="pace_medium">Medium (1s)</string>
+    <string name="pace_fast">Fast (0.5s)</string>
+    <string name="intensity_light">Light</string>
+    <string name="intensity_medium">Medium</string>
+    <string name="intensity_strong">Strong</string>
+</resources>
